@@ -1,6 +1,6 @@
-# learn about git and git-hub
+# Learn about git and github
 subscribe to me on youtube
 
-'''javascript
+```javascript
 console.log('hello world')
-'''
+```
